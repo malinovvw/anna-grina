@@ -1,0 +1,28 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/anna/113890949277/",
+  "name": "Анна",
+  "address": "Москва, ул. Грина, 30",
+  "phone": "+7 (968) 764-54-24",
+  "hours": "Пн–Пт 13:00–19:30; Сб–Вс — выходные",
+  "confirmedFeatures": [
+    "Пошив одежды",
+    "Ремонт трикотажа"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/6529816/2a0000018d20ae991717f2fd47648c848759/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/15294573/2a00000197210f9831be3214c0eeebce5453/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/18109934/2a0000019d694515dcc90b06a7046ba2334f/XXL_height"
+    }
+  ],
+  "logo": null,
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
